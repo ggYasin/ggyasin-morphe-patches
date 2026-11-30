@@ -1,6 +1,8 @@
 package app.template.patches.bale
 
 import app.morphe.patcher.Fingerprint
+import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
+import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 
 // Class names are R8-obfuscated and only valid for Bale 10.05.08 (180792).
 // RPC path strings and protobuf class names are not obfuscated and anchor each match.
@@ -73,4 +75,47 @@ internal object SignatureCheckFingerprint : Fingerprint(
     returnType = "Z",
     parameters = listOf("Landroid/content/Context;"),
     strings = listOf("f3r+DpgBgPku7zibAY3thpdMcxw=\n"),
+)
+
+/** Parser for the server's "message content changed" update. */
+internal object IncomingEditFingerprint : Fingerprint(
+    definingClass = "Lir/nasim/l9p;",
+    returnType = "Lir/nasim/gap;",
+    parameters = listOf("Lai/bale/proto/MessagingOuterClass\$UpdateMessageContentChanged;"),
+)
+
+/** Developer override that every remote feature flag check consults first. */
+internal object FeatureFlagOverrideFingerprint : Fingerprint(
+    definingClass = "Lir/nasim/d4m;",
+    returnType = "Ljava/lang/Boolean;",
+    parameters = listOf("Lir/nasim/pi9;"),
+    strings = listOf("app.settings.developer.feature_flag_override."),
+)
+
+/** Loader of the ads placed in the chat list. Returns an empty list when the request fails. */
+internal object ChatListAdFingerprint : Fingerprint(
+    definingClass = "Lir/nasim/zge;",
+    returnType = "Ljava/io/Serializable;",
+    parameters = listOf("Lir/nasim/k96;"),
+    strings = listOf("/bale.advertisement.v1.Advertisement/GetAdProvider"),
+)
+
+/** Loader of bot and sponsored-message ads. Returns null when the request fails. */
+internal object SponsoredMessageAdFingerprint : Fingerprint(
+    definingClass = "Lir/nasim/zge;",
+    returnType = "Ljava/lang/Object;",
+    parameters = listOf("I", "Lir/nasim/k96;", "Z"),
+    strings = listOf("/bale.advertisement.v1.Advertisement/GetAdProvider"),
+)
+
+/** Account info screen: the only caller in its class of the phone display formatter jbe.B. */
+internal object AccountInfoPhoneFingerprint : Fingerprint(
+    definingClass = "Lir/nasim/jbe;",
+    custom = { method, _ ->
+        method.implementation?.instructions?.any { instruction ->
+            val reference = (instruction as? ReferenceInstruction)?.reference as? MethodReference
+            reference?.definingClass == "Lir/nasim/jbe;" && reference.name == "B" &&
+                reference.parameterTypes.map { it.toString() } == listOf("Ljava/lang/String;")
+        } == true
+    },
 )
