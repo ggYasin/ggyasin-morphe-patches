@@ -24,6 +24,11 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 - Versions: `3.15.3` (`3327`, `arm64-v8a`), `3.14.1` (`3204`, `armeabi-v7a`)
 - Input format: complete APKS or XAPK bundle
 
+- App: Bale
+- Package: `ir.nasim`
+- Versions: `10.05.08 (180792)`
+- Input format: APK from bale.ai
+
 - App: 9GAG
 - Package: `com.ninegag.android.app`
 - Versions: `8.26.1` (`80260100`), `8.23.0` (`80230000`)
