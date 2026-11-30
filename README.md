@@ -37,9 +37,9 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.9.0](https://github.com/ggYasin/ggyasin-morphe-patches/releases/tag/v1.9.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;17 patches total
+> **[v1.10.0-dev.1](https://github.com/ggYasin/ggyasin-morphe-patches/releases/tag/v1.10.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;19 patches total
 <details open>
-<summary>📦 Bale&nbsp;&nbsp;•&nbsp;&nbsp;8 patches</summary>
+<summary>📦 Bale&nbsp;&nbsp;•&nbsp;&nbsp;10 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -52,11 +52,13 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 | [Allow copy, forward and save in protected chats](#allow-copy-forward-and-save-in-protected-chats) | Removes the app's content protection limits in restricted groups and channels. The server can still reject a forward. |  |
 | [Appear offline](#appear-offline) | Always reports your presence as offline, also while the app is open. |  |
 | [Do not count channel post views](#do-not-count-channel-post-views) | Still shows view counts on channel posts without adding your view to them. |  |
+| [Hide my phone number](#hide-my-phone-number) | Shows your number as dots, except the last two digits, on the account info screen. Copying it still copies the full number. |  |
 | [Hide read receipts](#hide-read-receipts) | Does not tell the server that you read messages. Chats are still marked as read on this phone. Choosing Mark as read in the chat list still tells the server. |  |
 | [Hide story views](#hide-story-views) | Does not report that you viewed a story. The story is still marked as seen on this phone. |  |
 | [Hide typing status](#hide-typing-status) | Does not send typing, recording or uploading activity to others. |  |
-| [Keep deleted messages](#keep-deleted-messages) | Ignores deletions made by others, so messages already on this phone stay. Your own deletions still work. Deletions made from your other devices are ignored too. |  |
-| [Remove chat banner ads](#remove-chat-banner-ads) | Does not load the sponsored banner shown at the top of chats. |  |
+| [Keep deleted messages](#keep-deleted-messages) | Ignores deletions made by others, so messages already on this phone stay, with a "Deleted" line added to their text or caption. Your own deletions still work. Deletions made from your other devices are kept too. |  |
+| [Keep edit history](#keep-edit-history) | When someone else edits a message, keeps the previous text below the new one. |  |
+| [Remove ads](#remove-ads) | Does not load the banner under the chat title, ads in the chat list, or bot and sponsored-message ads, and turns off Bale's other ad features. |  |
 
 </details>
 
