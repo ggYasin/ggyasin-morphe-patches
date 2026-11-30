@@ -116,3 +116,23 @@ login persistence.
 
 The blocked-host list is finite. It covers the hosts that were observed being
 requested for this version, not every tracker the app may use.
+
+## Patch Bale 10.05.08
+
+1. Download the original APK from `https://bale.ai/apk/bale.apk` and check it is
+   version `10.05.08 (180792)` signed by certificate SHA-256
+   `01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c`.
+2. Enable the Bale patches you want. All are on by default:
+   - **Hide read receipts**, **Hide typing status**, **Appear offline**,
+     **Hide story views** and **Do not count channel post views** stop the
+     app from sending that activity.
+   - **Keep deleted messages** ignores deletions made by others.
+   - **Allow copy, forward and save in protected chats** removes the app's
+     content protection limits.
+   - **Remove chat banner ads** stops loading the banner under the chat title.
+3. Patch and install. Uninstall the official app first; that deletes its local
+   data and you have to log in again.
+
+Every Bale patch also disables Bale's own signing-certificate check, which would
+otherwise reject the re-signed app. Details and the test checklist are in
+[the Bale notes](docs/bale-10.05.08.md).

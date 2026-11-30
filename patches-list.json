@@ -1,7 +1,77 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.8.0",
+  "version": "1.9.0-dev.1",
   "patches": [
+    {
+      "name": "Allow copy, forward and save in protected chats",
+      "description": "Removes the app's content protection limits in restricted groups and channels. The server can still reject a forward.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "ir.nasim",
+          "name": "Bale",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c"
+          ],
+          "targets": [
+            {
+              "version": "10.05.08 (180792)",
+              "versionCodes": {
+                "ARM64_V8A": 180792,
+                "ARMEABI_V7A": 180792,
+                "X86_64": 180792,
+                "X86": 180792
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Appear offline",
+      "description": "Always reports your presence as offline, also while the app is open.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "ir.nasim",
+          "name": "Bale",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c"
+          ],
+          "targets": [
+            {
+              "version": "10.05.08 (180792)",
+              "versionCodes": {
+                "ARM64_V8A": 180792,
+                "ARMEABI_V7A": 180792,
+                "X86_64": 180792,
+                "X86": 180792
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Deactivate Firebase Analytics (9GAG)",
       "description": "Optional: disables Firebase Analytics collection using its documented manifest setting. Does not remove Firebase services.",
@@ -30,6 +100,41 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 27,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Do not count channel post views",
+      "description": "Still shows view counts on channel posts without adding your view to them.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "ir.nasim",
+          "name": "Bale",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c"
+          ],
+          "targets": [
+            {
+              "version": "10.05.08 (180792)",
+              "versionCodes": {
+                "ARM64_V8A": 180792,
+                "ARMEABI_V7A": 180792,
+                "X86_64": 180792,
+                "X86": 180792
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
@@ -112,6 +217,111 @@
               },
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide read receipts",
+      "description": "Does not tell the server that you read messages. Chats are still marked as read on this phone. Choosing Mark as read in the chat list still tells the server.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "ir.nasim",
+          "name": "Bale",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c"
+          ],
+          "targets": [
+            {
+              "version": "10.05.08 (180792)",
+              "versionCodes": {
+                "ARM64_V8A": 180792,
+                "ARMEABI_V7A": 180792,
+                "X86_64": 180792,
+                "X86": 180792
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide story views",
+      "description": "Does not report that you viewed a story. The story is still marked as seen on this phone.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "ir.nasim",
+          "name": "Bale",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c"
+          ],
+          "targets": [
+            {
+              "version": "10.05.08 (180792)",
+              "versionCodes": {
+                "ARM64_V8A": 180792,
+                "ARMEABI_V7A": 180792,
+                "X86_64": 180792,
+                "X86": 180792
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide typing status",
+      "description": "Does not send typing, recording or uploading activity to others.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "ir.nasim",
+          "name": "Bale",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c"
+          ],
+          "targets": [
+            {
+              "version": "10.05.08 (180792)",
+              "versionCodes": {
+                "ARM64_V8A": 180792,
+                "ARMEABI_V7A": 180792,
+                "X86_64": 180792,
+                "X86": 180792
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
@@ -237,6 +447,41 @@
       "options": []
     },
     {
+      "name": "Keep deleted messages",
+      "description": "Ignores deletions made by others, so messages already on this phone stay. Your own deletions still work. Deletions made from your other devices are ignored too.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "ir.nasim",
+          "name": "Bale",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c"
+          ],
+          "targets": [
+            {
+              "version": "10.05.08 (180792)",
+              "versionCodes": {
+                "ARM64_V8A": 180792,
+                "ARMEABI_V7A": 180792,
+                "X86_64": 180792,
+                "X86": 180792
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "RTL SMS lists",
       "description": "Adds RTL conversation rows while keeping conversation titles left to right.",
       "default": true,
@@ -314,6 +559,41 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 27,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove chat banner ads",
+      "description": "Does not load the sponsored banner shown at the top of chats.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "ir.nasim",
+          "name": "Bale",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "01e57ffe9c7250e08d804c3e6bdfce097807bf5a9b30577629c9eb1b0422494c"
+          ],
+          "targets": [
+            {
+              "version": "10.05.08 (180792)",
+              "versionCodes": {
+                "ARM64_V8A": 180792,
+                "ARMEABI_V7A": 180792,
+                "X86_64": 180792,
+                "X86": 180792
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
