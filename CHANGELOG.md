@@ -1,3 +1,9 @@
+## [1.14.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.13.0...v1.14.0) (2026-12-23)
+
+### ✨ New Features
+
+* **playandlearn:** open local menu and scene access for 1.135 ARM64 ([#36](https://github.com/ggYasin/ggyasin-morphe-patches/issues/36)) ([4aee0d1](https://github.com/ggYasin/ggyasin-morphe-patches/commit/4aee0d19855d60b1faa8591dc09ffbd0cd1faea2))
+
 ## [1.13.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.12.0...v1.13.0) (2026-12-23)
 
 ### ✨ New Features

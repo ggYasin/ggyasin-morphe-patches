@@ -65,7 +65,7 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.13.0](https://github.com/ggYasin/ggyasin-morphe-patches/releases/tag/v1.13.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;21 patches total
+> **[v1.14.0](https://github.com/ggYasin/ggyasin-morphe-patches/releases/tag/v1.14.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;22 patches total
 <details open>
 <summary>📦 Bale&nbsp;&nbsp;•&nbsp;&nbsp;10 patches</summary>
 <br>
@@ -168,6 +168,21 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Play all BimiBoo Puzzles characters](#play-all-bimiboo-puzzles-characters) | Open the menu packs and character blockers in BimiBoo Puzzles 3.45 ARM64; does not modify purchases, subscriptions, or the restore flow. |  |
+
+</details>
+
+<details open>
+<summary>📦 BimiBoo Play and Learn&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 1.135 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Play all PlayAndLearn counting-game main-menu buttons](#play-all-playandlearn-counting-game-main-menu-buttons) | Routes the 1.135 ARM64 menu and click to existing open activity paths, enables in-scene input and preserves matching camera navigation. Does not modify store receipts, subscription ownership or install missing scenes. |  |
 
 </details>
 
