@@ -1,3 +1,9 @@
+## [1.14.1](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.14.0...v1.14.1) (2026-12-23)
+
+### 🐛 Bug Fixes
+
+* **playandlearn:** disable per-scene paywall blocker on open levels ([#37](https://github.com/ggYasin/ggyasin-morphe-patches/issues/37)) ([7396a24](https://github.com/ggYasin/ggyasin-morphe-patches/commit/7396a24b2f1e652ee3c13be6a6e6978b0b945cdb))
+
 ## [1.14.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.13.0...v1.14.0) (2026-12-23)
 
 ### ✨ New Features
