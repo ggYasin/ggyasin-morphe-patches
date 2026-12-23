@@ -34,6 +34,15 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 - Versions: `8.30.07` (`80300700`), `8.26.1` (`80260100`), `8.23.0` (`80230000`)
 - Input format: APK
 
+- App: BimiBoo Puzzles
+- Package: `com.bimiboo.puzzles`
+- Version: `3.45` (`1353`, `arm64-v8a`)
+- Input format: complete base + ARM64 split APKS/XAPK
+- Opt-in patch: **Play all BimiBoo Puzzles characters**. Two branches in the
+  menu pack-open and in-scene character-open rules change to their existing success paths. This is a static
+  native-code patch, not a purchase or subscription change. Gameplay on a real
+  device has not yet been verified; see [3.45 evidence](docs/bimiboo-3.45.md).
+
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
