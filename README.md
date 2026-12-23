@@ -43,6 +43,16 @@ turning on **Pre-release patches** in the source's options follows `dev`.
   native-code patch, not a purchase or subscription change. Gameplay on a real
   device has not yet been verified; see [3.45 evidence](docs/bimiboo-3.45.md).
 
+- App: BimiBoo Play and Learn
+- Package: `com.bimiboo.playandlearn`
+- Version: `1.135` (`1281`, `arm64-v8a`)
+- Input format: complete base + ARM64 split APKS/XAPK
+- Opt-in patch: **Play all PlayAndLearn counting-game main-menu buttons**. Four
+  local native consumer edits cover menu presentation, scene launch, collider
+  interaction and camera navigation; no global ownership/store code changes.
+  All 30 serialized menu scenes are present in the base APK, but device
+  gameplay is unverified; see [1.135 evidence and limits](docs/playandlearn-1.135.md).
+
 - App: BimiBoo Mysteries
 - Package: `com.bimiboo.mysteries`
 - Version: `2.92` (`1347`, `arm64-v8a`)
