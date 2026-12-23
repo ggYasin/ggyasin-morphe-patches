@@ -55,7 +55,7 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.12.0](https://github.com/ggYasin/ggyasin-morphe-patches/releases/tag/v1.12.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;20 patches total
+> **[v1.13.0](https://github.com/ggYasin/ggyasin-morphe-patches/releases/tag/v1.13.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;21 patches total
 <details open>
 <summary>📦 Bale&nbsp;&nbsp;•&nbsp;&nbsp;10 patches</summary>
 <br>
@@ -128,6 +128,21 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 | [In-house ad not clickable](#in-house-ad-not-clickable) | Stops the in-house ad from opening the Play Store when tapped, so an accidental click does not leave the game. The ad and its close button are otherwise unchanged. |  |
 | [In-house ad only](#in-house-ad-only) | Stops Offline Games from requesting rewarded ads, so the game always falls back to its own in-house ad. Banners and interstitials are untouched. |  |
 | [Instant in-house ad close](#instant-in-house-ad-close) | Shows the house-ad close button on opening, hides the countdown, and initializes its counter as complete. Loads patched native code for mounted installs. |  |
+
+</details>
+
+<details open>
+<summary>📦 BimiBoo Mysteries&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 2.92 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Play all BimiBoo Mysteries worlds](#play-all-bimiboo-mysteries-worlds) | Opens all ten worlds at the shared 2.92 ARM64 world-state gate. Does not modify store purchases, subscriptions or level progress. |  |
 
 </details>
 

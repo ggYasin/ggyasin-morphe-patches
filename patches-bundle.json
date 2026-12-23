@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-23T09:55:58",
-  "description": "## [1.12.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.11.0...v1.12.0) (2026-12-23)\n\n### ✨ New Features\n\n* **bimiboo:** open menu packs and character blockers for 3.45 ARM64 ([ecf7cdb](https://github.com/ggYasin/ggyasin-morphe-patches/commit/ecf7cdb414cda36fcff9182f855637875194e706))",
-  "download_url": "https://github.com/ggYasin/ggyasin-morphe-patches/releases/download/v1.12.0/patches-1.12.0.mpp",
+  "created_at": "2026-12-23T12:24:15",
+  "description": "## [1.13.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.12.0...v1.13.0) (2026-12-23)\n\n### ✨ New Features\n\n* **mysteries:** open world access for 2.92 ARM64 ([#35](https://github.com/ggYasin/ggyasin-morphe-patches/issues/35)) ([ac6ddd6](https://github.com/ggYasin/ggyasin-morphe-patches/commit/ac6ddd631e1e65e548e6ca4b6db553bc2569bafa))",
+  "download_url": "https://github.com/ggYasin/ggyasin-morphe-patches/releases/download/v1.13.0/patches-1.13.0.mpp",
   "signature_download_url": "",
-  "version": "1.12.0"
+  "version": "1.13.0"
 }

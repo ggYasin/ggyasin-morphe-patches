@@ -1,3 +1,9 @@
+## [1.13.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.12.0...v1.13.0) (2026-12-23)
+
+### ✨ New Features
+
+* **mysteries:** open world access for 2.92 ARM64 ([#35](https://github.com/ggYasin/ggyasin-morphe-patches/issues/35)) ([ac6ddd6](https://github.com/ggYasin/ggyasin-morphe-patches/commit/ac6ddd631e1e65e548e6ca4b6db553bc2569bafa))
+
 ## [1.12.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.11.0...v1.12.0) (2026-12-23)
 
 ### ✨ New Features
