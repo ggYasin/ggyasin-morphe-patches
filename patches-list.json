@@ -654,6 +654,34 @@
       "options": []
     },
     {
+      "name": "Play all PlayAndLearn counting-game main-menu buttons",
+      "description": "Routes the 1.135 ARM64 menu and click to existing open activity paths, enables in-scene input and preserves matching camera navigation. Does not modify store receipts, subscription ownership or install missing scenes.",
+      "default": false,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.bimiboo.playandlearn",
+          "name": "BimiBoo Play and Learn",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": null,
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.135",
+              "versionCodes": {
+                "ARM64_V8A": 1281
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "RTL SMS lists",
       "description": "Adds RTL conversation rows while keeping conversation titles left to right.",
       "default": true,
