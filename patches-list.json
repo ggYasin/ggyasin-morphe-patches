@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "patches": [
     {
       "name": "Allow copy, forward and save in protected chats",
@@ -590,6 +590,34 @@
               },
               "isExperimental": false,
               "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Play all BimiBoo Puzzles characters",
+      "description": "Open the menu packs and character blockers in BimiBoo Puzzles 3.45 ARM64; does not modify purchases, subscriptions, or the restore flow.",
+      "default": false,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.bimiboo.puzzles",
+          "name": "BimiBoo Puzzles",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": null,
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.45",
+              "versionCodes": {
+                "ARM64_V8A": 1353
+              },
+              "isExperimental": false,
+              "minSdk": null,
               "description": null
             }
           ]

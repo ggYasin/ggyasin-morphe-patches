@@ -1,3 +1,9 @@
+## [1.12.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.11.0...v1.12.0) (2026-12-23)
+
+### ✨ New Features
+
+* **bimiboo:** open menu packs and character blockers for 3.45 ARM64 ([ecf7cdb](https://github.com/ggYasin/ggyasin-morphe-patches/commit/ecf7cdb414cda36fcff9182f855637875194e706))
+
 ## [1.11.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.10.0...v1.11.0) (2026-12-23)
 
 ### ✨ New Features
