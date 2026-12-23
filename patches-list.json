@@ -655,7 +655,7 @@
     },
     {
       "name": "Play all PlayAndLearn counting-game main-menu buttons",
-      "description": "Routes the 1.135 ARM64 menu and click to existing open activity paths, enables in-scene input and preserves matching camera navigation. Does not modify store receipts, subscription ownership or install missing scenes.",
+      "description": "Routes the 1.135 ARM64 menu and click to existing open activity paths, disables the in-scene paywall blocker Image, enables local input and preserves camera navigation. Does not modify store receipts, subscription ownership or install missing scenes.",
       "default": false,
       "dependencies": [],
       "compatiblePackages": [

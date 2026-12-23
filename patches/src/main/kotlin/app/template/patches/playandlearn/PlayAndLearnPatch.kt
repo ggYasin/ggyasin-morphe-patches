@@ -36,6 +36,10 @@ private val localGates = listOf(
     LocalGate(0x28a423c, bytes("f303012a"), bytes("33008052")),
     // MainMenuStateSwitcher.cyq: keep the owned-style camera path consistent with menu.
     LocalGate(0x28e631c, bytes("a0040036"), bytes("1f2003d5")),
+    // Per-scene BuyFullVersionController.Start: open-style setup disables blocker Image.
+    LocalGate(0x2887394, bytes("a0040036"), bytes("1f2003d5")),
+    // Bimiboo.Paywall.ClickBlocker.dtp: recheck takes dtq (disable Image), not ze (paywall).
+    LocalGate(0x2951a94, bytes("a0000036"), bytes("1f2003d5")),
 )
 
 private fun ByteArray.sha256Hex() = MessageDigest.getInstance("SHA-256").digest(this)
@@ -58,12 +62,12 @@ private fun patchPlayAndLearnLibrary(bytes: ByteArray): ByteArray {
     return bytes
 }
 
-/** App-specific menu, launch, collider and camera consumer edits; no global ownership rule. */
+/** Local menu, scene setup, overlay tap, collider and camera edits; no global ownership rule. */
 @Suppress("unused")
 val allPlayAndLearnButtonsPatch = rawResourcePatch(
     name = "Play all PlayAndLearn counting-game main-menu buttons",
     description = "Routes the 1.135 ARM64 menu and click to existing open activity paths, " +
-        "enables in-scene input and preserves matching camera navigation. " +
+        "disables the in-scene paywall blocker Image, enables local input and preserves camera navigation. " +
         "Does not modify store receipts, subscription ownership or install missing scenes.",
     default = false,
 ) {

@@ -47,11 +47,13 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 - Package: `com.bimiboo.playandlearn`
 - Version: `1.135` (`1281`, `arm64-v8a`)
 - Input format: complete base + ARM64 split APKS/XAPK
-- Opt-in patch: **Play all PlayAndLearn counting-game main-menu buttons**. Four
-  local native consumer edits cover menu presentation, scene launch, collider
-  interaction and camera navigation; no global ownership/store code changes.
-  All 30 serialized menu scenes are present in the base APK, but device
-  gameplay is unverified; see [1.135 evidence and limits](docs/playandlearn-1.135.md).
+- Opt-in patch: **Play all PlayAndLearn counting-game main-menu buttons**. Six
+  local native consumer edits cover menu presentation, scene launch, per-scene
+  paywall Image setup and tap handling, collider interaction and camera navigation;
+  no global ownership/store code changes. The first four-site v1.14.0 build left
+  an in-scene paywall; see [1.135 evidence and limits](docs/playandlearn-1.135.md).
+  All 30 serialized menu scenes and their blocker components are present in the
+  base APK, but corrected-build device gameplay is unverified.
 
 - App: BimiBoo Mysteries
 - Package: `com.bimiboo.mysteries`
@@ -182,7 +184,7 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Play all PlayAndLearn counting-game main-menu buttons](#play-all-playandlearn-counting-game-main-menu-buttons) | Routes the 1.135 ARM64 menu and click to existing open activity paths, enables in-scene input and preserves matching camera navigation. Does not modify store receipts, subscription ownership or install missing scenes. |  |
+| [Play all PlayAndLearn counting-game main-menu buttons](#play-all-playandlearn-counting-game-main-menu-buttons) | Routes the 1.135 ARM64 menu and click to existing open activity paths, disables the in-scene paywall blocker Image, enables local input and preserves camera navigation. Does not modify store receipts, subscription ownership or install missing scenes. |  |
 
 </details>
 

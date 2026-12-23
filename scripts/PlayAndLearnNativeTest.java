@@ -6,9 +6,12 @@ import java.util.*;
 public class PlayAndLearnNativeTest {
     private static Method method;
     private static int checks;
-    private static final int[] OFFSETS = {0x28e7dbc, 0x28d7c40, 0x28a423c, 0x28e631c};
-    private static final byte[][] STOCK = {hex("400b0036"), hex("20050036"), hex("f303012a"), hex("a0040036")};
-    private static final byte[][] OPEN = {hex("1f2003d5"), hex("29000014"), hex("33008052"), hex("1f2003d5")};
+    private static final int[] OFFSETS = {0x28e7dbc, 0x28d7c40, 0x28a423c, 0x28e631c,
+                                         0x2887394, 0x2951a94};
+    private static final byte[][] STOCK = {hex("400b0036"), hex("20050036"), hex("f303012a"),
+                                          hex("a0040036"), hex("a0040036"), hex("a0000036")};
+    private static final byte[][] OPEN = {hex("1f2003d5"), hex("29000014"), hex("33008052"),
+                                         hex("1f2003d5"), hex("1f2003d5"), hex("1f2003d5")};
     private static byte[] hex(String s) { return java.util.HexFormat.of().parseHex(s); }
     private static void check(boolean yes, String message) {
         if (!yes) throw new AssertionError(message);
@@ -34,8 +37,11 @@ public class PlayAndLearnNativeTest {
             System.arraycopy(OPEN[i], 0, expected, OFFSETS[i], 4);
         }
         byte[] actual = apply(stock.clone());
-        check(Arrays.equals(actual, expected), "Exactly four local consumer edits and no other bytes");
+        check(Arrays.equals(actual, expected), "Exactly six local consumer edits and no other bytes");
         check(Arrays.equals(apply(actual.clone()), expected), "Idempotent second application");
+        byte[] v114 = stock.clone();
+        for (int i=0;i<4;i++) System.arraycopy(OPEN[i], 0, v114, OFFSETS[i], 4);
+        check(Arrays.equals(apply(v114), expected), "Upgrade existing v1.14 four-site image");
         for (int i=0;i<OFFSETS.length;i++) {
             byte[] partial = stock.clone();
             System.arraycopy(OPEN[i], 0, partial, OFFSETS[i], 4);

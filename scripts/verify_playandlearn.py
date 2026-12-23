@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the four local 1.135 ARM64 edits and APK payloads; not a device test."""
+"""Verify six local 1.135 ARM64 edits and APK payloads; not a device test."""
 import argparse
 import hashlib
 import io
@@ -20,6 +20,8 @@ SITES = (
     (0x28dbc40, 0x28d7c40, '20050036', '29000014', (0x28dbce4, 0x28dbc44), 0x28dbce4),
     (0x28a823c, 0x28a423c, 'f303012a', '33008052', (0x28a8240, 0x28a8240), 0x28a8240),
     (0x28ea31c, 0x28e631c, 'a0040036', '1f2003d5', (0x28ea3b0, 0x28ea320), 0x28ea320),
+    (0x288b394, 0x2887394, 'a0040036', '1f2003d5', (0x288b428, 0x288b398), 0x288b398),
+    (0x2955a94, 0x2951a94, 'a0000036', '1f2003d5', (0x2955aa8, 0x2955a98), 0x2955a98),
 )
 
 def sha(data): return hashlib.sha256(data).hexdigest()
@@ -75,7 +77,7 @@ def verify(source, result, baseline=None):
     for va, off, stock, opened, pcs, target in SITES:
         assert original[off:off+4] == bytes.fromhex(stock), f'Wrong stock at {hex(va)}'
         expected[off:off+4] = bytes.fromhex(opened)
-    assert patched == expected, 'Native output differs from the four audited instructions'
+    assert patched == expected, 'Native output differs from the six audited instructions'
     cases = 0
     for va, off, stock, opened, pcs, target in SITES:
         for value in (0, 1):
@@ -88,7 +90,7 @@ def verify(source, result, baseline=None):
     count = payloads(baseline, result) if baseline else None
     summary = {'native_sha256':sha(patched), 'instruction_cases':cases,
                'unchanged_payloads':count, 'device_tested':False}
-    print('PASS four exact native edits;', cases, 'stock/patched isolated ARM64 instruction cases')
+    print('PASS six exact native edits;', cases, 'stock/patched isolated ARM64 instruction cases')
     if count is not None: print('PASS',count,'other merged payloads unchanged')
     print('PATCHED NATIVE SHA-256',sha(patched))
     print('No Android/Unity gameplay test')
