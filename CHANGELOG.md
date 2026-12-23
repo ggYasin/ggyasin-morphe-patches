@@ -1,3 +1,9 @@
+## [1.11.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.10.0...v1.11.0) (2026-12-23)
+
+### ✨ New Features
+
+* support 9GAG 8.30.07 and Offline Games 3.17.1 ([eb3e510](https://github.com/ggYasin/ggyasin-morphe-patches/commit/eb3e51010bd04396623fb689a8728a2fd730d30c))
+
 ## [1.10.0](https://github.com/ggYasin/ggyasin-morphe-patches/compare/v1.9.0...v1.10.0) (2026-11-30)
 
 ### ✨ New Features

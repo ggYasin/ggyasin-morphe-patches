@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "patches": [
     {
       "name": "Allow copy, forward and save in protected chats",
@@ -88,6 +88,13 @@
             "85581f5f4501c97a2c8bfa6f8942cfa829b0fc2d531288d6d77ce16ff30e4219"
           ],
           "targets": [
+            {
+              "version": "8.30.07",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 27,
+              "description": null
+            },
             {
               "version": "8.26.1",
               "versionCodes": null,
@@ -201,6 +208,15 @@
           "appIconColor": "#263238",
           "signatures": null,
           "targets": [
+            {
+              "version": "3.17.1",
+              "versionCodes": {
+                "ARM64_V8A": 3483
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "3.15.3",
               "versionCodes": {
@@ -382,6 +398,15 @@
           "signatures": null,
           "targets": [
             {
+              "version": "3.17.1",
+              "versionCodes": {
+                "ARM64_V8A": 3483
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "3.15.3",
               "versionCodes": {
                 "ARM64_V8A": 3327
@@ -421,6 +446,15 @@
           "signatures": null,
           "targets": [
             {
+              "version": "3.17.1",
+              "versionCodes": {
+                "ARM64_V8A": 3483
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "3.15.3",
               "versionCodes": {
                 "ARM64_V8A": 3327
@@ -459,6 +493,15 @@
           "appIconColor": "#263238",
           "signatures": null,
           "targets": [
+            {
+              "version": "3.17.1",
+              "versionCodes": {
+                "ARM64_V8A": 3483
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "3.15.3",
               "versionCodes": {
@@ -620,6 +663,13 @@
             "85581f5f4501c97a2c8bfa6f8942cfa829b0fc2d531288d6d77ce16ff30e4219"
           ],
           "targets": [
+            {
+              "version": "8.30.07",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 27,
+              "description": null
+            },
             {
               "version": "8.26.1",
               "versionCodes": null,

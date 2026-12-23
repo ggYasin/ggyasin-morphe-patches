@@ -37,7 +37,7 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.10.0](https://github.com/ggYasin/ggyasin-morphe-patches/releases/tag/v1.10.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;19 patches total
+> **[v1.11.0](https://github.com/ggYasin/ggyasin-morphe-patches/releases/tag/v1.11.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;19 patches total
 <details open>
 <summary>📦 Bale&nbsp;&nbsp;•&nbsp;&nbsp;10 patches</summary>
 <br>
@@ -68,8 +68,8 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 
 **🎯 Supported versions:**
 
-| 8.26.1 | 8.23.0 |
-| :---: | :---: |
+| 8.30.07 | 8.26.1 | 8.23.0 |
+| :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -101,8 +101,8 @@ turning on **Pre-release patches** in the source's options follows `dev`.
 
 **🎯 Supported versions:**
 
-| 3.15.3 | 3.14.1 |
-| :---: | :---: |
+| 3.17.1 | 3.15.3 | 3.14.1 |
+| :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
