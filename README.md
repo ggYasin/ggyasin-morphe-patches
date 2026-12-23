@@ -43,6 +43,16 @@ turning on **Pre-release patches** in the source's options follows `dev`.
   native-code patch, not a purchase or subscription change. Gameplay on a real
   device has not yet been verified; see [3.45 evidence](docs/bimiboo-3.45.md).
 
+- App: BimiBoo Mysteries (new in this development branch)
+- Package: `com.bimiboo.mysteries`
+- Version: `2.92` (`1347`, `arm64-v8a`)
+- Input format: complete base + ARM64 split APKS/XAPK
+- Opt-in patch: **Play all BimiBoo Mysteries worlds**. One shared native enum
+  gate opens all ten implemented worlds' access states; unimplemented game/world
+  combinations and scene-availability checks remain intact. No device gameplay
+  test yet; see [2.92 evidence and limits](docs/mysteries-2.92.md).
+- The stable v1.12.0 inventory below predates this development-branch addition.
+
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->

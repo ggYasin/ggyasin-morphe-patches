@@ -598,6 +598,34 @@
       "options": []
     },
     {
+      "name": "Play all BimiBoo Mysteries worlds",
+      "description": "Opens all ten worlds at the shared 2.92 ARM64 world-state gate. Does not modify store purchases, subscriptions or level progress.",
+      "default": false,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.bimiboo.mysteries",
+          "name": "BimiBoo Mysteries",
+          "description": null,
+          "apkFileType": "XAPK_REQUIRED",
+          "appIconColor": null,
+          "signatures": null,
+          "targets": [
+            {
+              "version": "2.92",
+              "versionCodes": {
+                "ARM64_V8A": 1347
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Play all BimiBoo Puzzles characters",
       "description": "Open the menu packs and character blockers in BimiBoo Puzzles 3.45 ARM64; does not modify purchases, subscriptions, or the restore flow.",
       "default": false,
